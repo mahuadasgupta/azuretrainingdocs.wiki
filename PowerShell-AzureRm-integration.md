@@ -32,16 +32,22 @@ execute again
 
 * checking the version of azure power shell:
 > Get-Module AzureRM -list | Select-Object Name,Version,Path
- it should show
+ 
+it should show
 
 Name    Version Path
 ----    ------- ----
 AzureRM 5.5.0   C:\Program Files\WindowsPowerShell\Modules\AzureRM\5.5.0\AzureRM.psd1
  
-if not 
+if not execute
 
-<pre>Install-Module Azurerm
-Import-Module Azurerm</pre>
+<pre>* Install-Module Azurerm
+
+if we Notice that we're downloading from an untrusted repository. Here's how to use Set-PSRepository to make the PSGallery trusted:
+
+* Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
+
+* Import-Module Azurerm</pre>
 
 
 
