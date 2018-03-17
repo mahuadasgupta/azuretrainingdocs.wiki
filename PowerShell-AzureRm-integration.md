@@ -1,4 +1,4 @@
-# Create  Windows2016VM in Azure using  Powershell
+# Create  Windows2016 VM in Azure using  Powershell
 As discussed in previous session to create  Azure cloud  infrastructure ,we need to address availability of below
  
 *  A VM   name
@@ -54,7 +54,7 @@ if we Notice that we're downloading from an untrusted repository. Here's how to 
 > Login-AzureRmAccount
 # Create an Azure ResourceGroup 
 >  New-AzureRmResourceGroup -Name 'AzuretrainingPowershellGroup' -Location 'south central US'
-#Verify  AzureRSgroup
+# Verify  AzureRSgroup
 
 ![AzureResourceGroup](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/Azure_tr_RG_basic.png)
 
