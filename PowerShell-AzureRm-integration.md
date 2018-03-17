@@ -97,7 +97,7 @@ $vmConfig = New-AzureRmVMConfig -VMName $vmName -VMSize Standard_A1 |
   Set-AzureRmVMOperatingSystem -Windows -ComputerName $vmName -Credential $cred |
   Set-AzureRmVMSourceImage -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2016-Datacenter -Version latest |
   Add-AzureRmVMNetworkInterface -Id $nic.Id
-
+![allowed disk](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/azure_tr_disk_sizes_central.png)
 # Create a virtual machine
 New-AzureRmVM -ResourceGroupName $resourceGroup -Location $location -VM $vmConfig
 
