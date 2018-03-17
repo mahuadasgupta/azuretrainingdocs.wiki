@@ -1,15 +1,4 @@
-
-
-
-
-
-
-
-
-
-
-
-
+# Create  Windows2016VM in Azure using  Powershell
 As discussed in previous session to create  Azure cloud  infrastructure ,we need to address availability of below
  
 *  A VM   name
@@ -26,7 +15,33 @@ This can be done via webportal or Web Cli or Azure Cli or Powershell CLI.
 
 To address the same through powershell we need to perform below steps
 * Open the powershell in Admin mode
-* Verify if PowerShell has PowerShellGet Module Installed.
+* Verify if PowerShell has PowerShellGet Module Installed. ( in windows 10)
+
   > Get-Module PowerShellGet -list | Select-Object Name,Version,Path
+<PRE>Name          Version Path
+ ----          ------- ----
+ PowerShellGet 1.0.0.1 C:\Program Files\WindowsPowerShell\Modules\PowerShellGet\1.0.0.1\PowerShellGet.psd1</PRE>
+
+If not Download 64bit  and install from 
+> https://www.microsoft.com/en-us/download/details.aspx?id=51451
+execute again
+ > Get-Module PowerShellGet -list | Select-Object Name,Version,Path
+<PRE>Name          Version Path
+ ----          ------- ----
+ PowerShellGet 1.0.0.1 C:\Program Files\WindowsPowerShell\Modules\PowerShellGet\1.0.0.1\PowerShellGet.psd1</PRE>
+
+* checking the version of azure power shell:
+> Get-Module AzureRM -list | Select-Object Name,Version,Path
+ it should show
+
+Name    Version Path
+----    ------- ----
+AzureRM 5.5.0   C:\Program Files\WindowsPowerShell\Modules\AzureRM\5.5.0\AzureRM.psd1
+ 
+if not 
+
+<pre>Install-Module Azurerm
+Import-Module Azurerm</pre>
+
 
 
