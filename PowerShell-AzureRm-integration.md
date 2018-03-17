@@ -90,6 +90,7 @@ $nic = New-AzureRmNetworkInterface -Name AzureTrainingNic1 -ResourceGroupName $r
 
 # Create user object
 $cred = Get-Credential -Message "Enter a username and password for the virtual machine."
+![authentication](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/Create_Authentication.png)
 
 # Create a virtual machine configuration
 $vmConfig = New-AzureRmVMConfig -VMName $vmName -VMSize Standard_A1 |
