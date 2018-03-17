@@ -56,7 +56,7 @@ if we Notice that we're downloading from an untrusted repository. Here's how to 
 >  New-AzureRmResourceGroup -Name 'AzuretrainingPowershellGroup' -Location 'south central US'
 #Verify  AzureRSgroup
 
-
+![AzureResourceGroup](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/Azure_tr_RG_basic.png)
 
 # Variables for common values
 <pre>$resourceGroup = "AzuretrainingPowershellGroup"
