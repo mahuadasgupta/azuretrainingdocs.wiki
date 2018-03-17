@@ -49,5 +49,57 @@ if we Notice that we're downloading from an untrusted repository. Here's how to 
 
 * Import-Module Azurerm</pre>
 
+# Now login to Azure account: in powershell
+
+> Login-AzureRmAccount
+# Create an Azure ResourceGroup 
+>  New-AzureRmResourceGroup -Name 'AzuretrainingPowershellGroup' -Location 'south central US'
+
+
+# Variables for common values
+<pre>$resourceGroup = "AzuretrainingPowershellGroup"
+$location = "South Central US"
+$vmName = "Azuretraining"</pre>
+
+# Create a subnet configuration
+$subnetConfig = New-AzureRmVirtualNetworkSubnetConfig -Name AzuretrainingPowershellGroupSubnet -AddressPrefix 192.168.2.0/24
+
+# Create a virtual network
+$vnet = New-AzureRmVirtualNetwork -ResourceGroupName $resourceGroup -Location $location `
+  -Name AzureTrainingCustomvNET -AddressPrefix 192.168.0.0/16 -Subnet $subnetConfig
+
+# Create a public IP address and specify a DNS name
+$publicIp = New-AzureRmPublicIpAddress -ResourceGroupName $resourceGroup -Location $location `
+  -Name "AzureTraining$(Get-Random)" -AllocationMethod Dynamic -IdleTimeoutInMinutes 4
+$publicIp | Select-Object Name,IpAddress
+
+# Create an inbound network security group rule for port 3389
+<pre>$nsgRuleRDP = New-AzureRmNetworkSecurityRuleConfig -Name AzureTrainingSecurityGroupRuleRDP  -Protocol Tcp `
+  -Direction Inbound -Priority 1000 -SourceAddressPrefix * -SourcePortRange * -DestinationAddressPrefix * `
+  -DestinationPortRange 3389 -Access Allow</pre>
+
+# Create a network security group
+$nsg = New-AzureRmNetworkSecurityGroup -ResourceGroupName $resourceGroup -Location $location `
+  -Name AzureTrainingSecurityGroup -SecurityRules $nsgRuleRDP
+
+# Create a virtual network card and associate with public IP address and NSG
+$nic = New-AzureRmNetworkInterface -Name AzureTrainingNic1 -ResourceGroupName $resourceGroup -Location $location `
+  -SubnetId $vnet.Subnets[0].Id -PublicIpAddressId $publicIp.Id -NetworkSecurityGroupId $nsg.Id
+
+# Create user object
+$cred = Get-Credential -Message "Enter a username and password for the virtual machine."
+
+# Create a virtual machine configuration
+$vmConfig = New-AzureRmVMConfig -VMName $vmName -VMSize Standard_A1 |
+  Set-AzureRmVMOperatingSystem -Windows -ComputerName $vmName -Credential $cred |
+  Set-AzureRmVMSourceImage -PublisherName MicrosoftWindowsServer -Offer WindowsServer -Skus 2016-Datacenter -Version latest |
+  Add-AzureRmVMNetworkInterface -Id $nic.Id
+
+# Create a virtual machine
+New-AzureRmVM -ResourceGroupName $resourceGroup -Location $location -VM $vmConfig
+
+Once this is done go  to azure portal and  verify VM creation
+
+
 
 
