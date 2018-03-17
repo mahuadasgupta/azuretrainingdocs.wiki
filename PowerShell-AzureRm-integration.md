@@ -54,6 +54,8 @@ if we Notice that we're downloading from an untrusted repository. Here's how to 
 > Login-AzureRmAccount
 # Create an Azure ResourceGroup 
 >  New-AzureRmResourceGroup -Name 'AzuretrainingPowershellGroup' -Location 'south central US'
+#Verify  AzureRSgroup
+
 
 
 # Variables for common values
@@ -99,6 +101,7 @@ $vmConfig = New-AzureRmVMConfig -VMName $vmName -VMSize Standard_A1 |
 New-AzureRmVM -ResourceGroupName $resourceGroup -Location $location -VM $vmConfig
 
 Once this is done go  to azure portal and  verify VM creation
+
 
 
 
