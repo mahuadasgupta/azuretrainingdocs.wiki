@@ -72,7 +72,7 @@ $vnet = New-AzureRmVirtualNetwork -ResourceGroupName $resourceGroup -Location $l
   -Name AzureTrainingCustomvNET -AddressPrefix 192.168.0.0/16 -Subnet $subnetConfig
 
 # Create a public IP address and specify a DNS name
-$publicIp = New-AzureRmPublicIpAddress -ResourceGroupName $resourceGroup -Location $location `
+ $publicIp = New-AzureRmPublicIpAddress -ResourceGroupName $resourceGroup -Location $location `
   -Name "AzureTraining$(Get-Random)" -AllocationMethod Dynamic -IdleTimeoutInMinutes 4
 $publicIp | Select-Object Name,IpAddress
 
