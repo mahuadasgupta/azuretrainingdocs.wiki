@@ -52,6 +52,7 @@ if we Notice that we're downloading from an untrusted repository. Here's how to 
 # Now login to Azure account: in powershell
 
 > Login-AzureRmAccount
+![mahua_login](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/azurelogin-mahua.png)
 # Create an Azure ResourceGroup 
 >  New-AzureRmResourceGroup -Name 'AzuretrainingPowershellGroup' -Location 'south central US'
 # Verify  AzureRSgroup
