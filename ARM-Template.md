@@ -23,7 +23,7 @@ A  bare bone ARM template skeleton  looks like below
 <b>variables:</b>-> Values that are used as JSON fragments in the template to simplify template language expressions. its optional<br>
 <b>resources</b>:->Resource types that are deployed or updated in a resource group. this is a required field <br>
 <b>outputs</b>	:->Values that are returned after deployment. its optional<br>
-Below is a syntax of a fully matured ARM template skeleton
+> Below is a fully matured ARM template skeleton
 <pre> 
 {
     "$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
