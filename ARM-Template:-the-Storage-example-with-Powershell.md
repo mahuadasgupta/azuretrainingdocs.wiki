@@ -32,4 +32,4 @@ Create a file in local drive<b> AzuretrainingCustomStorage.JSON</b>
 * > Do the URL way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateUri http://kshounish.com/trainingvideos/AzurertrainingCustomStorage.json
 
 > verify 
-https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/ARM%20All%20Resource.png
+![URI](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/ARM%20All%20Resource.png)
