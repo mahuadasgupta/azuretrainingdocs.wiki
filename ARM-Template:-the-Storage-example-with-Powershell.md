@@ -31,5 +31,5 @@ Create a file in local drive<b> AzuretrainingCustomStorage.JSON</b>
 * > Do the Local File System Way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateFile c:\azuretraining\AzuretrainingCustomStorage.JSON
 * > Do the URL way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateUri http://kshounish.com/trainingvideos/AzurertrainingCustomStorage.json
 
-verify 
-
+> verify 
+https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/ARM%20All%20Resource.png
