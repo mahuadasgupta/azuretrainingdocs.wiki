@@ -20,8 +20,8 @@ _**_Assignment _**_
 *  >  create nested folder in one shot as  absolute/absoluteX/absolutex_1 & absolute/absoluteY/absolutex_1
 *  >  create  a nested folder in one short as  relative/relativeZ/relativey_1 & relative/relativeX/relativey_1
 *  > using relartive path go to relative/relativeZ/relativey_1
-*  > Sitting at relative/relativeZ/relativey_1 create folder  Absolute_Ext1/Absolute_Ext1.1/ in absolute/absoluteY/absolutex_1 using absolute path 
-*  > Sitting at relative/relativeZ/relativey_1 Absolute_Ext1_rel1/Absolute_Ext1_rel1.1/  in absolute/absoluteY/absolutex_1 using relative path 
+*  > Sitting at relative/relativeZ/relativey_1 create folder  Absolute_Ext1/Absolute_Ext1.1/ and absolute/absoluteY/absolutex_1 using absolute path 
+*  > Sitting at relative/relativeZ/relativey_1 create folder Absolute_Ext1_rel1/Absolute_Ext1_rel1.1/  and absolute/absoluteY/absolutex_1 using relative path 
 *  >Using relative path  change directory to   Absolute_Ext1/Absolute_Ext1.1/
 *  > using  Using relative path   create a folder of your absolute_Y under absolute folder,  change directoey to the same folder.
 * > using absolute path reach to relativey_1.
