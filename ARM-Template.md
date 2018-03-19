@@ -18,8 +18,97 @@ A  bare bone ARM template skeleton  looks like below
 }</pre>
 
 <b>$schema</b>	:->Location of the JSON schema file that describes the version of the template language. Allways usr the URL shown in skeleton. This fiels is required<br>
-<b>contentVersion</b>	:->Version of the template (such as 1.0.0.0). You can provide any value for this element. this field is optional.<br>
+<b>contentVersion</b>	:->Version of the template (such as 1.0.0.0). You can provide any value for this element. this field is orequired.<br>
 <b>parameters</b> :->Values that are provided when deployment is executed to customize resource deployment.<br>
 <b>variables:</b>-> Values that are used as JSON fragments in the template to simplify template language expressions. its optional<br>
 <b>resources</b>:->Resource types that are deployed or updated in a resource group. this is a required field <br>
 <b>outputs</b>	:->Values that are returned after deployment. its optional<br>
+Below is a syntax of a fully matured ARM template skeleton
+<pre> 
+{
+    "$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+    "contentVersion": "",
+    "parameters": {  
+        "<parameter-name>" : {
+            "type" : "<type-of-parameter-value>",
+            "defaultValue": "<default-value-of-parameter>",
+            "allowedValues": [ "<array-of-allowed-values>" ],
+            "minValue": <minimum-value-for-int>,
+            "maxValue": <maximum-value-for-int>,
+            "minLength": <minimum-length-for-string-or-array>,
+            "maxLength": <maximum-length-for-string-or-array-parameters>,
+            "metadata": {
+                "description": "<description-of-the parameter>" 
+            }
+        }
+    },
+    "variables": {
+        "<variable-name>": "<variable-value>",
+        "<variable-object-name>": {
+            <variable-complex-type-value>
+        },
+        "<variable-object-name>": {
+            "copy": [
+                {
+                    "name": "<name-of-array-property>",
+                    "count": <number-of-iterations>,
+                    "input": {
+                        <properties-to-repeat>
+                    }
+                }
+            ]
+        },
+        "copy": [
+            {
+                "name": "<variable-array-name>",
+                "count": <number-of-iterations>,
+                "input": {
+                    <properties-to-repeat>
+                }
+            }
+        ]
+    },
+    "resources": [
+      {
+          "condition": "<boolean-value-whether-to-deploy>",
+          "apiVersion": "<api-version-of-resource>",
+          "type": "<resource-provider-namespace/resource-type-name>",
+          "name": "<name-of-the-resource>",
+          "location": "<location-of-resource>",
+          "tags": {
+              "<tag-name1>": "<tag-value1>",
+              "<tag-name2>": "<tag-value2>"
+          },
+          "comments": "<your-reference-notes>",
+          "copy": {
+              "name": "<name-of-copy-loop>",
+              "count": "<number-of-iterations>",
+              "mode": "<serial-or-parallel>",
+              "batchSize": "<number-to-deploy-serially>"
+          },
+          "dependsOn": [
+              "<array-of-related-resource-names>"
+          ],
+          "properties": {
+              "<settings-for-the-resource>",
+              "copy": [
+                  {
+                      "name": ,
+                      "count": ,
+                      "input": {}
+                  }
+              ]
+          },
+          "resources": [
+              "<array-of-child-resources>"
+          ]
+      }
+    ],
+    "outputs": {
+        "<outputName>" : {
+            "type" : "<type-of-output-value>",
+            "value": "<output-value-expression>"
+        }
+    }
+}
+</pre>
