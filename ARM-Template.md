@@ -17,9 +17,9 @@ A  bare bone ARM template skeleton  looks like below
     "outputs": {  }
 }</pre>
 
-$schema	:->Location of the JSON schema file that describes the version of the template language. Allways usr the URL shown in skeleton. This fiels is required<br>
-contentVersion	:->Version of the template (such as 1.0.0.0). You can provide any value for this element. this field is optional.<br>
-parameters :->Values that are provided when deployment is executed to customize resource deployment.
-variables:-> Values that are used as JSON fragments in the template to simplify template language expressions. its optional
-resources:->Resource types that are deployed or updated in a resource group. this is a required field <br>
-outputs	:->Values that are returned after deployment. its optional<br>
+<b>$schema</b>	:->Location of the JSON schema file that describes the version of the template language. Allways usr the URL shown in skeleton. This fiels is required<br>
+<b>contentVersion</b>	:->Version of the template (such as 1.0.0.0). You can provide any value for this element. this field is optional.<br>
+<b>parameters</b> :->Values that are provided when deployment is executed to customize resource deployment.<br>
+<b>variables:</b>-> Values that are used as JSON fragments in the template to simplify template language expressions. its optional<br>
+<b>resources</b>:->Resource types that are deployed or updated in a resource group. this is a required field <br>
+<b>outputs</b>	:->Values that are returned after deployment. its optional<br>
