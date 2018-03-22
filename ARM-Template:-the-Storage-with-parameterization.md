@@ -56,3 +56,8 @@
   ],
   "outputs": {}
 }</pre>
+Login-AzureRmAccount
+
+Do the Local File System Way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateFile c:\azuretraning\AzuretrainingCustomStorage.JSON
+
+Do the URL way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateUri 
