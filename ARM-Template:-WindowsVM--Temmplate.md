@@ -1,4 +1,6 @@
 # WindowsVM Creation With ARM
+
+# Reference :https://github.com/Azure/azure-quickstart-templates
 <Pre>
 {
   "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
@@ -48,7 +50,7 @@
     "subnetName": "Subnet",
     "subnetPrefix": "10.0.0.0/24",
     "publicIPAddressName": "AzuretTrainigPublicIP",
-    "vmName": "AzuretTrainigWinVM",
+    "vmName": "AzureWinVM",
     "virtualNetworkName": "AzuretTrainigVNET",
     "subnetRef": "[resourceId('Microsoft.Network/virtualNetworks/subnets', variables('virtualNetworkName'), variables('subnetName'))]"
   },
