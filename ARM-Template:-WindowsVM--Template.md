@@ -184,4 +184,10 @@
     }
   }
 }</pre>
-AzuretrainingARMindowsVM
+
+> Login-AzureRmAccount
+
+> Do the Local File System Way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateFile c:\azuretraning\AzuretrainingARMindowsVM.JSON
+
+> Do the URL way: New-AzureRmResourceGroupDeployment -ResourceGroupName azuretraining -TemplateUri http://kshounish.com/trainingvideos/AzuretrainingARMindowsVM.JSON
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/ARM-WIN-VM.png)
