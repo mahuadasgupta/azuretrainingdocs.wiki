@@ -18,6 +18,15 @@ vi is one best utility to edit a file content. its not great to open a very larg
 instead one must use cat filename| less or more. this vi file we are using to  learn escape mode, insert mode,
 stundents wil learn how to go  to  end of the file and beginnng of the file, how to  copy a line and past it after another line 
 students will learn how to cut a  word and paste after other , how to copy a a letter and past it multiple times.</pre>
+* how to move   cursor  to next word ,  how to position end and beginng of next word, how to posiion cursor 3 words from current one.
+* how to go start and end of the file
+* how to search word vi in the file and navigate through multiple occurance of vi word forward and backward.
+* how to insert a new line  between 2 lines
+* copy 2 firs 2 lines and paste it after the end.
+* copy   the word  welcome and paste it 2  times after end of the line.
+* cut 5 letters  after  welcome and  paste it 5 times at the end of the  last line
+* copy  word dummy in first line and paster it at the begging of 3rd line.
+* cut the word skills and paste it at 3rd line after  word commands
 
 
 
