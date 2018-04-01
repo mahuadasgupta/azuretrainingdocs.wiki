@@ -1,0 +1,26 @@
+# SSH Trusted Relationship Setup 
+
+1) login to your account in training server anf do it  one time.
+> ssh-keygen -t rsa (  just press  couple of  return/enter  keys and complete)
+
+this  will create   .ssh/id_rsa and .ssh/id_rsa.pub in you home directory 
+
+2) using remote login create a  .ssh folder on destination  machine
+
+> ssh username@<destinationdockerip> mkdir -p .ssh
+> example 
+> ssh nikhil@172.17.0.6 mkdir -p .ssh
+
+3) using pipe concept   append the id_dsa.pub key to destination .ssh/authorized_key
+( caution never use > operator . this will overrite the file. instead alawasy use >>)
+> cat .ssh/id_rsa.pub | username@<destinationdockerip> 'cat >> .ssh/authorized_keys'
+
+ca> t .ssh/id_rsa.pub | ssh nikhil@172.17.0.6 'cat >> .ssh/authorized_keys'
+
+4) set the required permission on remote server
+> ssh nikhil@172.17.0.6 "chmod 700 .ssh; chmod 640 .ssh/authorized_keys"
+
+5)  login to remote system . It will login you in wihtout password 
+> ssh nikhil@172.17.0.6
+
+> Reference.(https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
