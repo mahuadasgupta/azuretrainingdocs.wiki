@@ -1,6 +1,7 @@
 # SSH Trusted Relationship Setup 
 
-1) login to your account in training server anf do it  one time.
+
+1) login to your account in training server kshounish.com and **do it  one time**.
 > ssh-keygen -t rsa (  just press  couple of  return/enter  keys and complete)
 
 this  will create   .ssh/id_rsa and .ssh/id_rsa.pub in you home directory 
@@ -24,3 +25,9 @@ ca> t .ssh/id_rsa.pub | ssh nikhil@172.17.0.6 'cat >> .ssh/authorized_keys'
 > ssh nikhil@172.17.0.6
 
 > Reference.(https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
+
+Exercise:
+* login to kshounish.com using ssh
+* login to  your own container
+* create a user called testssh
+* setup a trusted relationship between  your kshounish.com user and container user testssh. i.e when  you login to testssh in your  container it  should login without asking password.
