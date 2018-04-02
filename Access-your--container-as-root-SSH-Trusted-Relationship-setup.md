@@ -1,3 +1,13 @@
+# How to become admin of your own container
+
+As per the current setup  in training environment all users logs on as To  do system admin task we need  to  first become admin of our own container
+steps:
+
+* Login to  kshounish.com using putty 
+* Become  admin of you system:sudo -s
+* Become normal user back again: exit
+
+
 # SSH Trusted Relationship Setup 
 
 
