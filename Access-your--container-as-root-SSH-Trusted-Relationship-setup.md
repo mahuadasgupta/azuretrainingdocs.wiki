@@ -4,7 +4,8 @@ As per the current setup  in training environment all users logs on as To  do sy
 steps:
 
 * Login to  kshounish.com using putty 
-* Become  admin of you system:sudo -s
+* login to your container using your id
+*  Become  admin of you system:sudo -s
 * Become normal user back again: exit
 
 
