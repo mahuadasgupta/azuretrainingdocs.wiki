@@ -27,7 +27,7 @@ this  will create   .ssh/id_rsa and .ssh/id_rsa.pub in you home directory
 ( caution never use > operator . this will overrite the file. instead alawasy use >>)
 > cat .ssh/id_rsa.pub | username@<destinationdockerip> 'cat >> .ssh/authorized_keys'
 
-ca> t .ssh/id_rsa.pub | ssh nikhil@172.17.0.6 'cat >> .ssh/authorized_keys'
+> cat .ssh/id_rsa.pub | ssh nikhil@172.17.0.6 'cat >> .ssh/authorized_keys'
 
 4) set the required permission on remote server
 > ssh nikhil@172.17.0.6 "chmod 700 .ssh; chmod 640 .ssh/authorized_keys"
