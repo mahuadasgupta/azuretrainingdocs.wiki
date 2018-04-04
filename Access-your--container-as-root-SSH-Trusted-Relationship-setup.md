@@ -25,7 +25,7 @@ this  will create   .ssh/id_rsa and .ssh/id_rsa.pub in you home directory
 
 3) using pipe concept   append the id_dsa.pub key to destination .ssh/authorized_key
 ( caution never use > operator . this will overrite the file. instead alawasy use >>)
-> cat .ssh/id_rsa.pub | username@<destinationdockerip> 'cat >> .ssh/authorized_keys'
+> cat .ssh/id_rsa.pub | ssh username@<destinationdockerip> 'cat >> .ssh/authorized_keys'
 
 > cat .ssh/id_rsa.pub | ssh nikhil@172.17.0.6 'cat >> .ssh/authorized_keys'
 
