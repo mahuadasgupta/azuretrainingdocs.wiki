@@ -46,20 +46,20 @@ this  will create   .ssh/id_rsa and .ssh/id_rsa.pub in you home directory
 ![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step3.png)<br>
 ![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step4.png)<br>
 >copy key on the box<br>
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step5.png)
-> save it on .ssh/authorized_key of the intended user on server
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step6.png)
->  click on  save private key and save .ppk keys in local filesystem.
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step5.png)<br>
+> save it on .ssh/authorized_key of the intended user on server<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step6.png)<br>
+>  click on  save private key and save .ppk keys in local filesystem.<br>
 
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step7.png)
->start putty and set username@servername
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step8.png)
->setup the auth section with  the private key saved
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step9.png)
-> click on open
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step10.png)
-> it should automatically log you in.
-![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step11.png)
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step7.png)<nr>
+>start putty and set username@servername<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step8.png)<br>
+>setup the auth section with  the private key saved<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step9.png)<br>
+> click on open<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step10.png)<br>
+> it should automatically log you in.<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step11.png)<br>
  
 
 
