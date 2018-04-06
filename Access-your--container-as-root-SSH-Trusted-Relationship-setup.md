@@ -38,11 +38,17 @@ this  will create   .ssh/id_rsa and .ssh/id_rsa.pub in you home directory
 > Reference.(https://www.tecmint.com/ssh-passwordless-login-using-ssh-keygen-in-5-easy-steps/)
 
 ### How to use your own keys from putty
->![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step1.png)
- >![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step2.png)
- >![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step3.png)
- >![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step4.png)
- >![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step5.png)
+> install puttygen
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step1.png)<br>
+> launch puttygen<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step2.png)<br>
+> generate  key <br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step3.png)<br>
+![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step4.png)<br>
+>copy key on the box<br>
+ <pre>![](https://github.com/mahuadasgupta/azuretrainingdocs/blob/master/images/puttygen-step5.png)
+ 
+
 
 
 Exercise: 1)
@@ -50,4 +56,5 @@ Exercise: 1)
 * login to  your own container
 * create a user called testssh
 * setup a trusted relationship between  your kshounish.com user and container user testssh. i.e when  you login to testssh in your  container it  should login without asking password.
-
+Exercise: 2) create your own key and login to your user using putty without password.
+Exercise: 3) enforce putty to use a user credential of remoteserver.(kshounish.com)
